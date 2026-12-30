@@ -6,10 +6,12 @@ A complete, playable **offline** Flutter Android game featuring a colorful 3D ca
 
 ## Download APK & AAB
 
-Download the signed testing binaries directly from the **[Releases](https://github.com/jawadiqrar0-afk/nomzo-food-hunt/releases)** page:
-- `NOMZO_v1.0_testing.apk` — Installable Android APK (Android 7.0+ / minSdk 24, targetSdk 36)
-- `NOMZO_v1.0_testing.aab` — Android App Bundle (for Play Console testing)
-- `NOMZO_v1.0_APK_AAB.zip` — Bundled ZIP containing APK, AAB, and Testing Report
+Download the signed testing binaries directly from the **[`v1.0-downloads` branch](https://github.com/jawadiqrar0-afk/nomzo-food-hunt/tree/v1.0-downloads)**:
+- **[NOMZO_v1.0_testing.apk](https://github.com/jawadiqrar0-afk/nomzo-food-hunt/raw/v1.0-downloads/NOMZO_v1.0_testing.apk)** (`53.9 MB`) — Signed Android APK (Android 7.0+ / minSdk 24, targetSdk 36)
+- **[NOMZO_v1.0_testing.aab](https://github.com/jawadiqrar0-afk/nomzo-food-hunt/raw/v1.0-downloads/NOMZO_v1.0_testing.aab)** (`53.0 MB`) — Signed Android App Bundle (for Play Console testing)
+- **[NOMZO_Testing_Report_v1.0.md](https://github.com/jawadiqrar0-afk/nomzo-food-hunt/blob/v1.0-downloads/NOMZO_Testing_Report_v1.0.md)** — Automated tests, compliance audit, and SHA-256 checksums
+
+*(Click **Code → Download ZIP** on the [`v1.0-downloads` branch](https://github.com/jawadiqrar0-afk/nomzo-food-hunt/tree/v1.0-downloads) to grab both the APK and AAB together in a single ZIP file!)*
 
 ## Strictly Offline & Ad-Free Guarantee
 - Zero Google AdMob or ad SDKs
